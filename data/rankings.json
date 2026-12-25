@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T10:33:20.362Z",
+  "last_updated": "2026-12-25T10:53:00.483Z",
   "country": "India",
   "country_code": "in",
   "language": "en",
@@ -16,7 +16,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricstrike Login",
@@ -25,25 +25,25 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricstrike Signup",
-          "position": null,
-          "previous_position": 1,
+          "position": 1,
+          "previous_position": null,
           "change": null,
-          "url": null,
-          "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": "https://cricstrike.com",
+          "status": "ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricstrike Official Website",
-          "position": 5,
-          "previous_position": 2,
-          "change": -3,
-          "url": "https://cricstrike.com",
-          "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "position": null,
+          "previous_position": 5,
+          "change": null,
+          "url": null,
+          "status": "not_ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricstrike app",
@@ -52,7 +52,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricstrike app download",
@@ -61,7 +61,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricstrike register",
@@ -70,16 +70,16 @@
           "change": 0,
           "url": "https://cricstrike.com",
           "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricstrike platform",
-          "position": 1,
-          "previous_position": null,
+          "position": null,
+          "previous_position": 1,
           "change": null,
-          "url": "https://cricstrike.com",
-          "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": null,
+          "status": "not_ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         }
       ]
     },
@@ -93,7 +93,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelo24race Login",
@@ -102,16 +102,16 @@
           "change": 0,
           "url": "https://khelo24race.com",
           "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelo24race Signup",
-          "position": 1,
-          "previous_position": null,
+          "position": null,
+          "previous_position": 1,
           "change": null,
-          "url": "https://khelo24race.com",
-          "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": null,
+          "status": "not_ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelo24race Official Website",
@@ -120,7 +120,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelo24race app",
@@ -129,7 +129,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelo24race app download",
@@ -138,16 +138,16 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelo24race register",
-          "position": null,
+          "position": 1,
           "previous_position": null,
           "change": null,
-          "url": null,
-          "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": "https://khelo24race.com",
+          "status": "ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelo24race platform",
@@ -156,7 +156,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         }
       ]
     },
@@ -170,7 +170,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch99",
@@ -179,7 +179,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch 99",
@@ -188,7 +188,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch Login",
@@ -197,7 +197,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch Signup",
@@ -206,7 +206,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch Official Website",
@@ -215,7 +215,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch app",
@@ -224,7 +224,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch app download",
@@ -233,7 +233,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch register",
@@ -242,7 +242,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelo Exchange",
@@ -251,7 +251,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch Account",
@@ -260,7 +260,7 @@
           "change": 0,
           "url": "https://kheloexch99.com",
           "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch Sign In",
@@ -269,7 +269,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch Customer Care",
@@ -278,16 +278,16 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch Official Link",
-          "position": 1,
-          "previous_position": null,
+          "position": null,
+          "previous_position": 1,
           "change": null,
-          "url": "https://kheloexch99.com",
-          "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": null,
+          "status": "not_ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch Portal",
@@ -296,7 +296,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch99 App Download",
@@ -305,16 +305,16 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch99 Account",
-          "position": 1,
+          "position": null,
           "previous_position": 1,
-          "change": 0,
-          "url": "https://kheloexch99.com",
-          "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "change": null,
+          "url": null,
+          "status": "not_ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch99 Register",
@@ -323,7 +323,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch99 Login",
@@ -332,7 +332,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch99 Platform",
@@ -341,16 +341,16 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Kheloexch99 Website",
-          "position": 1,
+          "position": null,
           "previous_position": 1,
-          "change": 0,
-          "url": "https://kheloexch99.com",
-          "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "change": null,
+          "url": null,
+          "status": "not_ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         }
       ]
     },
@@ -364,7 +364,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch247",
@@ -373,7 +373,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch Login",
@@ -382,25 +382,25 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch Signup",
-          "position": null,
+          "position": 1,
           "previous_position": null,
           "change": null,
-          "url": null,
-          "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": "https://cricmatch247.com",
+          "status": "ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch Official Website",
-          "position": null,
+          "position": 1,
           "previous_position": null,
           "change": null,
-          "url": null,
-          "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": "https://cricmatch247.com",
+          "status": "ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch app",
@@ -409,61 +409,61 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch app download",
           "position": 2,
-          "previous_position": null,
-          "change": null,
+          "previous_position": 2,
+          "change": 0,
           "url": "https://cricmatch247.com",
           "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch register",
           "position": 1,
-          "previous_position": null,
-          "change": null,
+          "previous_position": 1,
+          "change": 0,
           "url": "https://cricmatch247.com",
           "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch platform",
           "position": 1,
-          "previous_position": null,
-          "change": null,
+          "previous_position": 1,
+          "change": 0,
           "url": "https://cricmatch247.com",
           "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch247 Official Website",
-          "position": 1,
-          "previous_position": null,
-          "change": null,
-          "url": "https://cricmatch247.com",
-          "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
-        },
-        {
-          "keyword": "Cricmatch247 Register",
           "position": null,
           "previous_position": 1,
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
-          "keyword": "Cricmatch247 Signup",
+          "keyword": "Cricmatch247 Register",
           "position": null,
           "previous_position": null,
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
+        },
+        {
+          "keyword": "Cricmatch247 Signup",
+          "position": 1,
+          "previous_position": null,
+          "change": null,
+          "url": "https://cricmatch247.com",
+          "status": "ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch247 App",
@@ -472,7 +472,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch247 Login",
@@ -481,7 +481,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Cricmatch247 Website",
@@ -490,7 +490,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         }
       ]
     },
@@ -504,7 +504,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun Login",
@@ -513,16 +513,16 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun Signup",
           "position": 1,
-          "previous_position": null,
-          "change": null,
+          "previous_position": 1,
+          "change": 0,
           "url": "https://khelofun.com",
           "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun Official Website",
@@ -531,7 +531,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun app",
@@ -540,7 +540,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun app download",
@@ -549,7 +549,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun Register",
@@ -558,7 +558,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun platform",
@@ -567,7 +567,7 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun portal",
@@ -576,16 +576,16 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun Affiliates",
-          "position": null,
+          "position": 1,
           "previous_position": null,
           "change": null,
-          "url": null,
-          "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": "https://affiliate.khelofun.com",
+          "status": "ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun Customer Care",
@@ -594,16 +594,16 @@
           "change": null,
           "url": null,
           "status": "not_ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "checked_at": "2026-12-25T10:53:00.483Z"
         },
         {
           "keyword": "Khelofun Official Link",
-          "position": 4,
-          "previous_position": null,
+          "position": null,
+          "previous_position": 4,
           "change": null,
-          "url": "https://khelofun.com",
-          "status": "ranking",
-          "checked_at": "2026-12-23T10:33:20.362Z"
+          "url": null,
+          "status": "not_ranking",
+          "checked_at": "2026-12-25T10:53:00.483Z"
         }
       ]
     }
